@@ -1,0 +1,56 @@
+# VS Code
+- 명령팔레트 : Ctrl + shift + P
+- vscode 설정: Ctrl+,
+- 편집기 분할 : Ctrl + \
+- 편집기 레이아웃 세로, 가로 : shift + alt + 0
+- 선택범위추가 : Ctrl + D
+- 문서 안의 모든 동일한 텍스트 선택 : Ctrl + shift + L
+- 행 단위로 텍스트를 편집 : alt + ↑ ↓
+- 특정행을 상하로 복사하고 싶을 때 : alt + shift + ↑ ↓
+- 커서를 확대하여 여러행을 한 번에 편집 : ctrl + alt + ↑ ↓
+- 연속하지 않은 부분을 수정 : alt + '클릭'
+- Markdown 파일생성(텍스트구조화) : 파일명.md
+  : # 다음에 공백을 띄우면 그 행은 제목으로 취급된다
+  : # 의 수에 따라 1~6까지의 우선순위가 지정된다
+  : * 뒤에 공백을 띄우면 그 행은 리스트의 항목으로 취급된다
+  : *이텔릭체* / **굵은 글씨** / ***이텔릭체 굵은글씨***
+  : 테이블 표현방법은 헤더가 되는 항목을 | 로 구분하여 나열하고, 
+    다음 행에 - 2개씩을 헤더 항목과 같은 개수만큼 | 로 구분한다
+    <입력예>
+            |확장자|파일
+            |--|--
+            |.md|Markdown 파일|
+            |.js|javascrip 파일|
+          
+  : 이미지표시(jpg, png) : ![이미지대체텍스트](이미지경로)
+    <입력예>
+            ![태양 아이콘](image/07_July.png)
+  : 블록인용 : 들여쓰여 다른 단락과 다른 스타일로 표시
+    <입력예>
+            > 1차 들여쓰기
+            >> 2차 들여쓰기
+
+  : 링크 : 링크를 삽입한다 []안에 링크텍스트 ()안에 url
+    <입력예>
+            [네이버](https://www.naver.com)
+  : MarkDown 레퍼런스
+  https://learn.microsoft.com/ko-kr/contribute/content/markdown-reference
+
+- 검색 : Ctrl + F
+- 바꾸기 : Ctrl + H
+- 여러 파일에서 한꺼번에 검색 : Ctrl + Shift + F
+- 여러 파일에서 바꾸기 : Ctrl + Shift + H
+- 정규표현식을 활용한 검색 : Ctrl + F -> alt + R 
+https://learn.microsoft.com/ko-kr/dotnet/standard/base-types/regular-expression-language-quick-reference
+
+- 명령팔레트 : Ctrl + shift + P 
+- 키보드 단축키를 열기 : Ctrl + K -> Ctrl + S
+- 환경설정열기 : Ctrl + , 또는 
+              : Ctrl + Shift + P -> Settings -> Open User Settings
+  > Editor: Font Family   (글꼴종류 변경)
+  > Editor: Font Size     (글꼴크기 변경)
+  > Editor: Line Height   (행 높이를 변경)
+  > Editor: Line numbers  (on/off/relative 커서가 있었던 위치부터 떨어진 거리/ interval 10행마다)
+  > Workbench: Color Theme  (전체 배경색을 변경)
+- Ctrl + Space : 코드보완기능
+- Ctrl + / : // 주석처리
